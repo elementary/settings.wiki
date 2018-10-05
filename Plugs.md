@@ -3,11 +3,13 @@ Plugs are the pages inside Switchboard (System Settings).
 # Searching settings
 Settings in plugs should be easily findable through the System Settings search bar and the Applications menu. To achieve this each plug should provide a `search` function that returns a map with key value pairs:
 - Key: setting path, like:
+  - `Applications → Default → Web browser`
   - `Keyboard → Shortcuts`
   - `Keyboard → Layout → Compose Key`
   - `Displays → Night Light → Color temperature`
   - `Mouse & Touchpad → Middle click paste`
 - Value: location of setting. Like:
+  - `"defaults"`
   - `"Shortcuts"`
   - `"Layout"`
   - `"night-light"`
@@ -18,6 +20,7 @@ In case of Search in System Settings, the query is matched to the setting paths.
 
 ## Search in Applications menu
 In case of the Applications menu it needs to open the right location through a URI, like:
+- `settings://applications/defaults`
 - `settings://input/keyboard`
 - `settings://input/keyboard/shortcuts`
 - `settings://display/night-light`
