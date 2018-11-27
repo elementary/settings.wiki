@@ -19,7 +19,7 @@ The settings application then needs to define `x-scheme-handler/settings` as a M
 
 ### Standard links
 
-These are proposed standard links to be used by developers. Having a nice fallback scheme should mean that your settings app doesn’t necessarily have to implement all of these or in this particular hierarchy and it should still send users to a useful location. This is very much open to discussion and debate so please leave comments :)
+These are proposed standard links to be used by developers. Having a nice fallback scheme should mean that your settings app doesn’t necessarily have to implement all of these or in this particular hierarchy and it should still send users to a useful location. This is very much open to discussion and debate so please email with any feedback or comments!
 
 | Link                               | Description                             | Fallback(s)               |
 |:-----------------------------------|:----------------------------------------|:--------------------------|
