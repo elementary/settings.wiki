@@ -1,17 +1,21 @@
-# Preference Opening Specification (Proposal)
+# Proposal
 
-Corentin Noël <corentin@elementary.io>
+This is a proposal for inclusion at FreeDesktop.org. It is currently implemented by [elementary OS](https://elementary.io) and the Pantheon desktop environment.
 
-Cassidy James Blaede <cassidy@elementary.io>
+## Authors 
 
-## Version 1.1
+- Corentin Noël <corentin@elementary.io>
+- Cassidy James Blaede <cassidy@elementary.io>
+
+## Version 1.0
 
 Nov 26, 2018
 
 ### Introduction
 
 There are multiple settings centers with different panels and configurations, but there is no way to open a specific preference panel from any app that would be available in any Desktop Environment.
-The settings application then needs to define x-scheme-handler/settings as a MIMEType in its .desktop file
+
+The settings application then needs to define `x-scheme-handler/settings` as a MIMEType in its .desktop file.
 
 ### Standard links
 
@@ -19,7 +23,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 
 | Link                               | Description                            | Fallback(s)            |
 |:-----------------------------------|:---------------------------------------|:-----------------------|
-| `settings://`                      | Main Application                       | ∅                                           |
+| `settings://`                      | Main Application                       |                        |
 | `settings://desktop`               | Change global desktop settings         | settings               |
 | `settings://desktop/wallpaper`     | Change wallpaper(s)                    | desktop, settings      |
 | `settings://desktop/dock`          | Change dock settings                   | desktop, settings      |
