@@ -42,8 +42,8 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://network`               | Manage network enablement               | settings                  |
 | `settings://network/bluetooth`     | Manage Bluetooth settings               | network, settings         |
 | `settings://network/share`         | Manage shared content                   | network, settings         |
-| `settings://accounts`              | Manage accounts                         | settings                  |
-| `settings://accounts/online`       | Manage online accounts                  | accounts, settings        |
+| `settings://accounts`              | Manage local user accounts              | settings                  |
+| `settings://accounts/online`       | Manage connected online accounts        | accounts, settings        |
 | `settings://time`                  | Manage time/timezone preferences        | settings                  |
 | `settings://date`                  | Manage date preferences                 | settings                  |
 | `settings://universal-access`      | Manage accessibility                    | settings                  |
