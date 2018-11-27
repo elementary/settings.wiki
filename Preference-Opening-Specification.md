@@ -7,7 +7,7 @@ This is a proposal for inclusion at FreeDesktop.org. It is currently implemented
 - Corentin Noël <corentin@elementary.io>
 - Cassidy James Blaede <cassidy@elementary.io>
 
-## Version 1.0
+## Version 1.0 (Draft)
 
 Nov 26, 2018
 
