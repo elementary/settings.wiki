@@ -1,0 +1,66 @@
+# Preference Opening Specification (Proposal)
+
+Corentin Noël <corentin@elementary.io>
+
+Cassidy James Blaede <cassidy@elementary.io>
+
+## Version 1.1
+
+Nov 26, 2018
+
+### Introduction
+
+There are multiple settings centers with different panels and configurations, but there is no way to open a specific preference panel from any app that would be available in any Desktop Environment.
+The settings application then needs to define x-scheme-handler/settings as a MIMEType in its .desktop file
+
+### Standard links
+
+These are proposed standard links to be used by developers. Having a nice fallback scheme should mean that your settings app doesn’t necessarily have to implement all of these or in this particular hierarchy and it should still send users to a useful location. This is very much open to discussion and debate so please leave comments :)
+
+| Link                               | Description                            | Fallback(s)            |
+|:-----------------------------------|:---------------------------------------|:-----------------------|
+| `settings://`                      | Main Application                       | ∅                                           |
+| `settings://desktop`               | Change global desktop settings         | settings               |
+| `settings://desktop/wallpaper`     | Change wallpaper(s)                    | desktop, settings      |
+| `settings://desktop/dock`          | Change dock settings                   | desktop, settings      |
+| `settings://display`               | Change screen resolution/orientation   | settings               |
+| `settings://display/color`         | Manage color preferences               | display, settings      |
+| `settings://language`              | Change user/system language            | settings               |
+| `settings://sound`                 | Change sound input/output settings     | settings               |
+| `settings://power`                 | Manage power preferences               | settings               |
+| `settings://input`                 | Manage all input settings              | settings               |
+| `settings://input/pointing`        | Manage all point-type input settings   | input, settings        |
+| `settings://input/keyboard`        | Manage keyboard preferences            | input, settings        |
+| `settings://input/pointing/mouse`  | Manage mouse input preferences         | input, settings        |
+| `settings://input/pointing/touch`  | Manage touch input preferences         | input, settings        |
+| `settings://input/wacom`           | Manage available wacom tablets         | input, settings        |
+| `settings://printer`               | Manage printers and tasks              | settings               |
+| `settings://network`               | Manage network enablement              | settings               |
+| `settings://network/bluetooth`     | Manage bluetooth settings              | network, settings      |
+| `settings://network/share`         | Manage shared content                  | network, settings      |
+| `settings://accounts`              | Manage accounts                        | settings               |
+| `settings://accounts/online`       | Manage online accounts                 | accounts, settings     |
+| `settings://time`                  | Manage time/timezone preferences       | settings               |
+| `settings://date`                  | Manage date preferences                | settings               |
+| `settings://universal-access`      | Manage accessibility                   | settings               |
+| `settings://security`              | Manage overall security                | settings               |
+| `settings://security/privacy`      | Manage system privacy                  | security, settings     |
+| `settings://security/firewall`     | Manage firewall settings in particular | security, settings     |
+| `settings://applications/defaults` | Define apps used by xdg-open           | applications, settings |
+| `settings://applications/startup`  | Manage applications at startup         | applications, settings |
+
+### Deprecated
+
+These schemas were proposed and previously used, but should be replaced
+
+| Link                     | Recommendation                        |
+|:-------------------------|:--------------------------------------|
+| `settings://input/mouse` | Use `settings://input/pointing/mouse` |
+| `settings://input/touch` | Use `settings://input/pointing/touch` |
+---
+
+[Original version Version 0.1 (1st July 2014)](https://docs.google.com/document/d/1N0uqNtVXEFn3cLgNMeN75mP_dpMpCco-7uw5PKow-_Q/edit#heading=h.g3993ev4bprh)
+
+---
+
+See also: [Making System Settings Access a Cross-Desktop Feature](https://medium.com/elementaryos/making-system-settings-access-a-cross-desktop-feature-c98eadcaea30)
