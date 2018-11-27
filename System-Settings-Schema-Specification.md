@@ -21,38 +21,38 @@ The settings application then needs to define `x-scheme-handler/settings` as a M
 
 These are proposed standard links to be used by developers. Having a nice fallback scheme should mean that your settings app doesn’t necessarily have to implement all of these or in this particular hierarchy and it should still send users to a useful location. This is very much open to discussion and debate so please email with any feedback or comments!
 
-| Link                                      | Description                             | Fallback(s)                   |
-|:------------------------------------------|:----------------------------------------|:------------------------------|
-| `settings://`                             | Main Application                        |                               |
-| `settings://desktop`                      | Change global desktop settings          | settings                      |
-| `settings://desktop/appearance`           | Change desktop appearance               | desktop, settings             |
-| `settings://desktop/appearance/wallpaper` | Change wallpaper(s)                     | appearance, desktop, settings |
-| `settings://desktop/dock`                 | Change dock settings                    | desktop, settings             |
-| `settings://display`                      | Change screen resolution/orientation    | settings                      |
-| `settings://display/color`                | Manage color preferences                | display, settings             |
-| `settings://language`                     | Change user/system language             | settings                      |
-| `settings://sound`                        | Change sound input/output settings      | settings                      |
-| `settings://power`                        | Manage power preferences                | settings                      |
-| `settings://input`                        | Manage all input settings               | settings                      |
-| `settings://input/pointing`               | Manage all pointer-type input settings  | input, settings               |
-| `settings://input/pointing/mouse`         | Manage mouse input preferences          | pointing, input, settings     |
-| `settings://input/pointing/touch`         | Manage touch input preferences          | pointing, input, settings     |
-| `settings://input/pointing/stylus`        | Manage stylus-type pointers and tablets | pointing, input, settings     |
-| `settings://input/keyboard`               | Manage keyboard preferences             | input, settings               |
-| `settings://printer`                      | Manage printers and tasks               | settings                      |
-| `settings://network`                      | Manage network enablement               | settings                      |
-| `settings://network/bluetooth`            | Manage Bluetooth settings               | network, settings             |
-| `settings://network/share`                | Manage shared content                   | network, settings             |
-| `settings://accounts`                     | Manage local user accounts              | settings                      |
-| `settings://accounts/online`              | Manage connected online accounts        | accounts, settings            |
-| `settings://time`                         | Manage time/timezone preferences        | settings                      |
-| `settings://date`                         | Manage date preferences                 | settings                      |
-| `settings://universal-access`             | Manage accessibility                    | settings                      |
-| `settings://security`                     | Manage overall security                 | settings                      |
-| `settings://security/privacy`             | Manage system privacy                   | security, settings            |
-| `settings://security/firewall`            | Manage firewall settings in particular  | security, settings            |
-| `settings://applications/defaults`        | Define apps used by xdg-open            | applications, settings        |
-| `settings://applications/startup`         | Manage applications at startup          | applications, settings        |
+| Link                                      | Description                               | Fallback(s)                   |
+|:------------------------------------------|:------------------------------------------|:------------------------------|
+| `settings://`                             | Main Application                          |                               |
+| `settings://desktop`                      | Change global desktop settings            | settings                      |
+| `settings://desktop/appearance`           | Change desktop appearance                 | desktop, settings             |
+| `settings://desktop/appearance/wallpaper` | Change wallpaper(s)                       | appearance, desktop, settings |
+| `settings://desktop/dock`                 | Change dock settings                      | desktop, settings             |
+| `settings://display`                      | Change screen resolution/orientation      | settings                      |
+| `settings://display/color`                | Manage color preferences                  | display, settings             |
+| `settings://language`                     | Change user/system language               | settings                      |
+| `settings://sound`                        | Change sound input/output settings        | settings                      |
+| `settings://power`                        | Manage power preferences                  | settings                      |
+| `settings://input`                        | Manage all input settings                 | settings                      |
+| `settings://input/pointing`               | Manage shared pointer-type input settings | input, settings               |
+| `settings://input/pointing/mouse`         | Manage mouse input preferences            | pointing, input, settings     |
+| `settings://input/pointing/touch`         | Manage touch input preferences            | pointing, input, settings     |
+| `settings://input/pointing/stylus`        | Manage stylus-type pointers and tablets   | pointing, input, settings     |
+| `settings://input/keyboard`               | Manage keyboard preferences               | input, settings               |
+| `settings://printer`                      | Manage printers and tasks                 | settings                      |
+| `settings://network`                      | Manage network enablement                 | settings                      |
+| `settings://network/bluetooth`            | Manage Bluetooth settings                 | network, settings             |
+| `settings://network/share`                | Manage shared content                     | network, settings             |
+| `settings://accounts`                     | Manage local user accounts                | settings                      |
+| `settings://accounts/online`              | Manage connected online accounts          | accounts, settings            |
+| `settings://time`                         | Manage time/timezone preferences          | settings                      |
+| `settings://date`                         | Manage date preferences                   | settings                      |
+| `settings://universal-access`             | Manage accessibility                      | settings                      |
+| `settings://security`                     | Manage overall security                   | settings                      |
+| `settings://security/privacy`             | Manage system privacy                     | security, settings            |
+| `settings://security/firewall`            | Manage firewall settings in particular    | security, settings            |
+| `settings://applications/defaults`        | Define apps used by xdg-open              | applications, settings        |
+| `settings://applications/startup`         | Manage applications at startup            | applications, settings        |
 
 ### Deprecated
 
