@@ -33,7 +33,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://sound`                 | Change sound input/output settings     | settings               |
 | `settings://power`                 | Manage power preferences               | settings               |
 | `settings://input`                 | Manage all input settings              | settings               |
-| `settings://input/pointing`        | Manage all point-type input settings   | input, settings        |
+| `settings://input/pointing`        | Manage all pointer-type input settings | input, settings        |
 | `settings://input/keyboard`        | Manage keyboard preferences            | input, settings        |
 | `settings://input/pointing/mouse`  | Manage mouse input preferences         | input, settings        |
 | `settings://input/pointing/touch`  | Manage touch input preferences         | input, settings        |
