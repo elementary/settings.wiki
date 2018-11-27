@@ -55,7 +55,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 
 ### Deprecated
 
-These schemas were proposed and previously used, but should be replaced
+These schemas were proposed and previously used, but should be replaced with their respective recommendations.
 
 | Link                     | Recommendation                        |
 |:-------------------------|:--------------------------------------|
