@@ -65,8 +65,7 @@ These schemas were proposed and previously used, but should be replaced with the
 
 ---
 
-[Original version Version 0.1 (1st July 2014)](https://docs.google.com/document/d/1N0uqNtVXEFn3cLgNMeN75mP_dpMpCco-7uw5PKow-_Q/edit#heading=h.g3993ev4bprh)
+Original version: [Preferences Opening Specification version 0.1 (1st July 2014)](https://docs.google.com/document/d/1N0uqNtVXEFn3cLgNMeN75mP_dpMpCco-7uw5PKow-_Q/edit#heading=h.g3993ev4bprh)
 
----
 
 See also: [Making System Settings Access a Cross-Desktop Feature](https://medium.com/elementaryos/making-system-settings-access-a-cross-desktop-feature-c98eadcaea30)
