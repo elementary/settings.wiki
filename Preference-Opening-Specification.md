@@ -57,11 +57,11 @@ These are proposed standard links to be used by developers. Having a nice fallba
 
 These schemas were proposed and previously used, but should be replaced with their respective recommendations.
 
-| Link                     | Recommendation                        |
-|:-------------------------|:--------------------------------------|
-| `settings://input/mouse` | Use `settings://input/pointing/mouse` |
-| `settings://input/touch` | Use `settings://input/pointing/touch` |
-| `settings://input/wacom` | Use `settings://input/pointing/stylus |
+| Link                     | Recommendation                         |
+|:-------------------------|:---------------------------------------|
+| `settings://input/mouse` | Use `settings://input/pointing/mouse`  |
+| `settings://input/touch` | Use `settings://input/pointing/touch`  |
+| `settings://input/wacom` | Use `settings://input/pointing/stylus` |
 
 ---
 
