@@ -53,7 +53,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://security/locking`             | Manage system locking behavior                    | security, settings            |
 | `settings://privacy`                      | Manage system privacy                             | settings                      |
 | `settings://privacy/location`             | Manage location services privacy                  | privacy, settings             |
-| `settings://privacy/trash`                | Manage automatic deletion of temp and trash files | privacy , settings            |
+| `settings://privacy/trash`                | Manage automatic deletion of temp and trash files | privacy, settings           |
 | `settings://applications/defaults`        | Define apps used by xdg-open                      | applications, settings        |
 | `settings://applications/startup`         | Manage applications at startup                    | applications, settings        |
 
