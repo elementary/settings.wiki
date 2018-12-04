@@ -50,6 +50,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://universal-access`             | Manage accessibility                              | settings                      |
 | `settings://security`                     | Manage overall security                           | settings                      |
 | `settings://security/firewall`            | Manage firewall settings in particular            | security, settings            |
+| `settings://security/locking`             | Manage system locking behavior                    | security, settings            |
 | `settings://privacy`                      | Manage system privacy                             | settings                      |
 | `settings://privacy/location`             | Manage location services privacy                  | privacy, settings             |
 | `settings://privacy/trash`                | Manage automatic deletion of temp and trash files | privacy , settings            |
