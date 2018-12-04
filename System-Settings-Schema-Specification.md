@@ -67,7 +67,7 @@ These schemas were proposed and/or previously used, but should be replaced with 
 | `settings://input/mouse`                | Use `settings://input/pointing/mouse`         |
 | `settings://input/touch`                | Use `settings://input/pointing/touch`         |
 | `settings://input/wacom`                | Use `settings://input/pointing/stylus`        |
-| `settings://security/housekeeping       | Use `settings://privacy/trash`                |
+| `settings://security/housekeeping`      | Use `settings://privacy/trash`                |
 | `settings://security/screensaver`       | Use `settings://security/locking`             |
 | `settings://security/privacy`           | Use `settings://privacy`                      |
 | `settings://security/privacy/location`  | Use `settings://privacy/location`             |
