@@ -59,15 +59,18 @@ These are proposed standard links to be used by developers. Having a nice fallba
 
 ### Deprecated
 
-These schemas were proposed and previously used, but should be replaced with their respective recommendations.
+These schemas were proposed and/or previously used, but should be replaced with their respective recommendations.
 
-| Link                           | Recommendation                                |
-|:-------------------------------|:----------------------------------------------|
-| `settings://desktop/wallpaper` | Use `settings://desktop/appearance/wallpaper` |
-| `settings://input/mouse`       | Use `settings://input/pointing/mouse`         |
-| `settings://input/touch`       | Use `settings://input/pointing/touch`         |
-| `settings://input/wacom`       | Use `settings://input/pointing/stylus`        |
-| `settings://security/privacy`  | Use `settings://privacy`                      |
+| Link                                    | Recommendation                                |
+|:----------------------------------------|:----------------------------------------------|
+| `settings://desktop/wallpaper`          | Use `settings://desktop/appearance/wallpaper` |
+| `settings://input/mouse`                | Use `settings://input/pointing/mouse`         |
+| `settings://input/touch`                | Use `settings://input/pointing/touch`         |
+| `settings://input/wacom`                | Use `settings://input/pointing/stylus`        |
+| `settings://security/housekeeping       | Use `settings://privacy/trash`                |
+| `settings://security/screensaver`       | Use `settings://security/locking`             |
+| `settings://security/privacy`           | Use `settings://privacy`                      |
+| `settings://security/privacy/location`  | Use `settings://privacy/location`             |
 
 ---
 
