@@ -32,6 +32,8 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://display/color`                | Manage color preferences                          | display, settings             |
 | `settings://language`                     | Change user/system language                       | settings                      |
 | `settings://sound`                        | Change sound input/output settings                | settings                      |
+| `settings://sound/output`                 | Change sound output settings specifically         | sound, settings               |
+| `settings://sound/input`                  | Change sound input settings specifically          | sound, settings               |
 | `settings://power`                        | Manage power preferences                          | settings                      |
 | `settings://input`                        | Manage all input settings                         | settings                      |
 | `settings://input/pointing`               | Manage shared pointer-type input settings         | input, settings               |
