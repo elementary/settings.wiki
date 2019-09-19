@@ -7,9 +7,9 @@ This is a proposal for inclusion at FreeDesktop.org. It is currently implemented
 - Corentin Noël <corentin@elementary.io>
 - Cassidy James Blaede <cassidy@elementary.io>
 
-## Version 1.0 (Draft)
+## Version 1.1 (Draft)
 
-Dec 4, 2018
+Sep 19, 2019
 
 ### Introduction
 
@@ -24,6 +24,7 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | Link                                      | Description                                       | Fallback(s)                   |
 |:------------------------------------------|:--------------------------------------------------|:------------------------------|
 | `settings://`                             | Main Application                                  |                               |
+| `settings://about`                        | View system information                           | settings                      |
 | `settings://accounts`                     | Manage local user accounts                        | settings                      |
 | `settings://accounts/online`              | Manage connected online accounts                  | accounts, settings            |
 | `settings://applications/defaults`        | Define apps used by xdg-open                      | applications, settings        |
