@@ -7,9 +7,9 @@ This is a proposal for inclusion at FreeDesktop.org. It is currently implemented
 - Corentin Noël <corentin@elementary.io>
 - Cassidy James Blaede <cassidy@elementary.io>
 
-## Version 1.1 (Draft)
+## Version 1.2
 
-Sep 19, 2019
+Feb 3, 2021
 
 ### Introduction
 
@@ -25,6 +25,8 @@ These are proposed standard links to be used by developers. Having a nice fallba
 |:------------------------------------------|:--------------------------------------------------|:------------------------------|
 | `settings://`                             | Main Application                                  |                               |
 | `settings://about`                        | View system information                           | settings                      |
+| `settings://about/hardware`               | View device hardware information                  | about, settings               |
+| `settings://about/os`                     | View operating system information                 | about, settings               |
 | `settings://accounts`                     | Manage local user accounts                        | settings                      |
 | `settings://accounts/online`              | Manage connected online accounts                  | accounts, settings            |
 | `settings://applications/defaults`        | Define apps used by xdg-open                      | applications, settings        |
@@ -36,6 +38,8 @@ These are proposed standard links to be used by developers. Having a nice fallba
 | `settings://desktop/dock`                 | Change dock settings                              | desktop, settings             |
 | `settings://display`                      | Change screen resolution/orientation              | settings                      |
 | `settings://display/color`                | Manage color preferences                          | display, settings             |
+| `settings://display/night-light`          | Manage Night Light or red shift preferences       | display, settings             |
+| `settings://firmware`                     | View and update device firmware                   | settings                      |
 | `settings://input`                        | Manage all input settings                         | settings                      |
 | `settings://input/keyboard`               | Manage keyboard preferences                       | input, settings               |
 | `settings://input/pointing`               | Manage shared pointer-type input settings         | input, settings               |
